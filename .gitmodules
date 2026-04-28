@@ -1,0 +1,9 @@
+[submodule "text-to-image"]
+	path = text-to-image
+	url = https://github.com/pasmala2004/Etbaly-text2image.git
+[submodule "image-to-3D"]
+	path = image-to-3D
+	url = https://github.com/pasmala2004/Etbaly-image23D
+[submodule "preparing-and-slicing"]
+	path = preparing-and-slicing
+	url = https://github.com/pasmala2004/Etbaly-STL2Gcode
